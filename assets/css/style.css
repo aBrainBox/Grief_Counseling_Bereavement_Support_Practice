@@ -1580,6 +1580,8 @@ html.theme-shrink::view-transition-new(root) {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+  align-items: center;
+  text-align: center;
   padding: calc(var(--spacing-base) * 6);
 }
 
@@ -1589,7 +1591,7 @@ html.theme-shrink::view-transition-new(root) {
   font-weight: 400;
   font-style: italic;
   color: #ffffff;
-  margin: 0 0 0.5rem 0;
+  margin: 0 auto 0.5rem auto;
   max-width: 720px;
   line-height: 1.5;
 }
