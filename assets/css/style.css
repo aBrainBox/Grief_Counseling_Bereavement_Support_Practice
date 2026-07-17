@@ -1416,11 +1416,11 @@ html.theme-shrink::view-transition-new(root) {
 
   .hero-split-image {
     height: 400px;
-    order: 1;
+    order: 2;
   }
 
   .hero-split-content {
-    order: 2;
+    order: 1;
   }
 }
 
